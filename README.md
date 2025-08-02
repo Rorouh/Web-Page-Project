@@ -157,7 +157,3 @@ $ php -S localhost:8000
 ## 9 · Licencia
 
 Código fuente bajo licencia **MIT**. Imágenes pertenecen al dominio público o © Museo Británico.
-
----
-
-> *Para más detalles revisa la memoria «Practica2.pdf», donde se explica paso a paso la implementación y se incluyen diagramas ER y capturas de pantalla.*

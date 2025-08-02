@@ -1,0 +1,1053 @@
+@media screen and (min-width: 1100px){
+    header{
+        background-color: #333;
+        color: white;
+        display : flex;
+        padding: 1% 0;
+        padding-top: 1%;
+        padding-left: 1%;
+        margin: 0;
+        width: 100%; /* Ancho del 100% */
+        
+    }
+    .main_index{
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center; /* Centrar verticalmente */
+        width: fit-content /* Ancho del 100% */
+    }
+    .coleccion_main{
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center; /* Centrar verticalmente */
+        width: fit-content;
+    }
+    .coleccion {
+        padding-left: 300px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        padding-right: 50px;
+        
+        display: grid; /* Para organizar las secciones como yo quiero*/
+        
+        gap: 20px; /* Espacio entre las columnas y filas */ 
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,2fr));
+    }
+    #menu_coleccion {
+        position: flex;
+        width: 200px; /* Ancho del menú */
+        background-color: #f1f1f1; /* Color de fondo del menú */
+        padding: 20px;
+    }
+
+    .footer_coleccion {
+        display: flex;
+        background-color: #333;
+        justify-content: center; /* Centrar horizontalmente */
+        width: 100%; /* ajusta según sea necesario */
+        padding: 0;
+        margin: 0;
+        border: 0;
+    }
+}
+
+@media screen and (max-width: 1100px){
+    header{
+        background-color: #333;
+        color: white;
+        display : flex;
+        padding: 1% 0;
+        padding-top: 1%;
+        padding-left: 1%;
+        margin: 0;
+        width: fit-content; /* Ancho del 100% */
+    }
+    .main_index{
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center; /* Centrar verticalmente */
+        width: fit-content; /* Ancho del 100% */
+    }
+    .coleccion_main{
+        padding-top: 50px;
+        padding-bottom: 50px;
+        padding-right: 50px;
+        
+        display: grid; /* Para organizar las secciones como yo quiero*/
+        
+        gap: 20px; /* Espacio entre las columnas y filas */ 
+        grid-template-columns: repeat(1,1fr);
+    
+    }
+    .coleccion{
+        padding-left: 0px;
+    
+        display: grid; /* Para organizar las secciones como yo quiero*/
+        
+        gap: 20px; /* Espacio entre las columnas y filas */ 
+        display: grid;
+        grid-template-columns: repeat(1, 1fr); /* Crea 2 columnas iguales */
+        
+    }
+    .coleccion {
+        padding-left: 175px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        padding-right: 50px;
+        
+        display: grid; /* Para organizar las secciones como yo quiero*/
+        
+        gap: 20px; /* Espacio entre las columnas y filas */ 
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(250px,2fr));
+    
+    }
+    
+    #menu_coleccion {
+        position:static;
+        width: 200px; /* Ancho del menú */
+        background-color: #f1f1f1; /* Color de fondo del menú */
+        padding: 20px;
+        
+    }
+
+    .footer{
+        width: 100%;
+    }
+    .footer_coleccion h4 {
+        padding: 10px 0;
+        background-color: white;
+        color: black;
+        text-align: center;
+        margin:0;
+        border: 0;
+    }
+    .footer_coleccion {
+        display: flex;
+        justify-content: flex-end; /* Centrar horizontalmente */
+        width: 100%; /* ajusta según sea necesario */
+        padding: 0;
+        margin: 0;
+        border: 0;
+    }
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: Arial, sans-serif;
+    height: 100%;
+
+    flex-direction: column;
+    box-sizing: border-box; /* Incluyo padding y borde en el ancho y alto de los elementos */
+    overflow-x: hidden; /* Evito el desplazamiento horizontal */
+}
+
+.index{
+    background-color: #333;
+
+} 
+
+.main_index{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header #icono {
+    width: 100%; /* Ancho de la imagen del logotipo */
+    max-height: 100%; /* Altura máxima de la imagen del logotipo */
+    max-width: 90%;
+    margin-left: 1%; /* Espaciado a la izquierda del logotipo */
+    margin-right: 1%; /* Espaciado a la derecha del logotipo */
+    padding-right: 20px;
+    min-height: 50px;
+    min-width: 100px;
+}
+header h1{
+    margin : 0;
+}
+
+
+footer h4 {
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    margin:0;
+    border: 0;
+}
+footer h4 img {
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+}
+
+/*----------------------------------*/
+/*  Contenido principal de la imagen de la pagina principal */
+.contenedorCentrado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* Establece la altura al 100% de la ventana */
+    
+}
+
+.contenedorImagen {
+    margin: 0;
+    position: relative;
+}
+
+.textoEncima {
+    position: absolute;
+    top: 50%; /* Alinea el texto en el centro verticalmente */
+    left: 50%; /* Alinea el texto en el centro horizontalmente */
+    transform: translate(-50%, -50%); /* Centra el texto completamente */
+    text-align: center; /* Centra el texto horizontalmente */
+    color: white; /* Color del texto */
+    -webkit-text-stroke: 2px black; /* Contorno para que se vea bien el texto en la imagen */
+}
+
+.textoEncima h1 {
+    font-size: 92px; /* Tamaño de fuente del título */
+    margin: 0; /* Elimina el margen predeterminado */
+}
+
+.textoEncima p {
+    font-size: 48px; /* Tamaño de fuente del párrafo */
+    margin: 0; /* Elimina el margen predeterminado */
+    -webkit-text-stroke: 0px;
+}
+
+.contenedorImagen img {
+    display: block; /* Para evitar espacios debajo de la imagen */
+    width: 100%; /* Ajusta el ancho de la imagen al contenedor */
+    height: 100%; /* Altura automática para mantener la proporción */
+
+}
+
+/*----------------------------------*/
+/* 1º linea del nav */
+
+nav ul {
+    padding-left: 40px;
+}
+/* 2º linea del nav */
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+/* 3º linea del nav */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Enlaces del menu */
+nav ul li ul {
+    display: relative;
+    color:white;
+    margin-left: 200px ;
+    font-weight:400;
+    font-size:15px;
+    padding:1px;
+    letter-spacing:1px;
+}
+/*Items del menu*/
+nav ul li ul li {
+    position:relative;
+    float:left;
+    margin:0;
+    padding:10px;
+}
+/*Efecto al pasar el raton encima de cada elemento del menu*/
+nav ul li ul li:hover {
+    background:#063581;
+    text-decoration: underline;
+}
+
+/*Efecto al pasar el raton encima de la casilla "menu"*/
+nav ul li #menu:hover + #obj_menu{
+    opacity: 1;
+    transition-delay: 0s;
+}
+nav ul li #obj_menu{
+    transition-delay: 3s;
+    opacity: 0;
+    transition: opacity 0.1;
+}
+
+
+/*----------------------------------*/
+/* Secciones de formulario.html */
+/* Configuracion de el formulario de la web para iniciar sesion */
+.estructura_formulario {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.formulario {
+    margin: 50px;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.formulario_seccion{
+    margin-bottom: 20px;
+}
+.formulario_seccion label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.formulario_seccion input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.formulario_seccion button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+.formulario_seccion button:hover {
+    background-color: #012a57;
+}
+
+.altausuarios{
+    text-align: center;
+    padding: 50px;
+}
+
+
+/*----------------------------------*/
+/* Secciones de las colecciones.html */
+.coleccion_main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.coleccion {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Crea 2 columnas iguales */
+    gap: 50px; /* Espacio entre las columnas y filas */
+    padding: 0 50px; /* Espacio lateral */
+    width: 100%;
+    max-width: 1200px; /* Limita el ancho máximo del contenedor */
+    margin: 0 auto;
+    justify-content: center;
+}
+
+
+.coleccion article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px black;
+    transition: box-shadow 0.5s, transform 0.5s;
+}
+
+.coleccion article img {
+    width: 100%;
+    height: auto;
+    max-height: 200px; /* Limitar la altura de las imágenes */
+    object-fit: cover; /* Ajustar las imágenes para cubrir el área */
+}
+
+.coleccion article h4 {
+    font-size: medium;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+    padding-bottom: 10px; /* Espacio debajo del texto */
+}
+
+/* Animación cuando se pasa el cursor sobre el artículo */
+.coleccion article:hover {
+    box-shadow: 0 0 15px black; /* Aumenta la sombra */
+    transform: scale(1.05); /* Agranda el artículo ligeramente */
+}
+
+
+/* Menu izquierdo de la coleccion */
+#menu_coleccion {
+    position: flex;
+    width: 150px; 
+    background-color: #f1f1f1; /* Color de fondo del menú */
+    padding: 10px; /* Reducción del padding */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad */
+    border-radius: 8px; 
+}
+
+#menu_coleccion h4 {
+    font-size: 14px; 
+    font-weight: bold; /* Texto en negrita */
+    margin-bottom: 8px; 
+    color: #333; /* Color del texto */
+}
+
+#menu_coleccion ul {
+    list-style-type: none; /* Quitar viñetas */
+    padding: 0;
+    margin: 0;
+}
+
+#menu_coleccion ul li {
+    padding: 5px; 
+    margin-bottom: 5px; 
+    background-color: #fff; /* Fondo blanco */
+    border: 1px solid #ddd; /* Borde gris claro */
+    border-radius: 4px; /* Bordes redondeados */
+    transition: background-color 0.3s, box-shadow 0.3s; /* Transiciones */
+}
+
+#menu_coleccion ul li:hover {
+    background-color: #eaeaea; /* Fondo gris claro al pasar el ratón */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Sombra al pasar el ratón */
+}
+
+#menu_coleccion ul li a {
+    text-decoration: none; /* Quitar subrayado */
+    color: #333; /* Color del texto */
+    display: block;
+    font-size: 12px; 
+}
+
+#menu_coleccion ul li a:hover {
+    color: #007bff; 
+}
+
+
+/*----------------------------------*/
+/* Secciones de visita.html */
+/* Configuracion del mapa del museo */
+
+.mapa{
+    display: grid;
+    grid-template-columns: auto auto auto; /* Tres columnas de tamaño automático */
+    gap: 30px 200px; /* Espacio entre los divs */
+    justify-content: center; /* Se alinean de manera equidistante entre ellos sobre el eje principal que es el horizontal*/
+}
+.mapa .textoDebajo{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    text-align: center; /* Centrar el contenido */
+    grid-column: 1 / -1; /* Hacer que el texto ocupe todas las columnas */
+}
+
+.mapa h2{
+    font-weight: bold;
+    color: black;
+    padding-top: 20px;
+    margin: 0;
+    border: 0;
+    gap : 0px;
+    text-align: center; /* Centrar el contenido */
+    grid-column: 1 / -1; /* Hacer que el texto ocupe todas las columnas */
+
+}
+.mapa .textoIzquierda #visita article{
+    margin: 2px;
+    text-align: center;
+}
+.mapa .textoIzquierda #visita h4{
+    display: inline-block;
+    background-color: yellow;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+.mapa .textoIzquierda #visita p{
+    margin-top: 1px;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+.mapa .textoIzquierda #visita .secundario{
+    margin : 1px;
+    color : rgb(148, 148, 148) ;
+    font-size: 12px;
+}
+.descarga {
+    text-align: center;
+    padding: 0;
+    border-bottom: 0;
+    margin-bottom: 0;
+}
+.descarga img{
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+}
+/*----------------------------------*/
+/* Secciones de exposiciones.html */
+/* Configuracion de las Exposiciones Activas */
+
+.exposiciones{
+    padding: 20px;
+    margin: 0;
+    border: 0;
+    background-color: orange;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+
+#fondo_exposiciones {
+    background-image: url('imagenes/fondo_exposiciones.jpg'); /* Reemplaza 'ruta/a/la/imagen.jpg' con la ruta de tu imagen */
+    background-size: cover; /* Ajusta la imagen para cubrir toda el área del contenedor */
+    background-position: center; /* Centra la imagen */
+    background-attachment: fixed; /* Fija la imagen en su posición, sin desplazarse con el contenido de la página */
+    padding: 100px;
+    padding-top: 220px;
+}
+
+#marco_exposicion{
+    background-color: black;
+    color: white;
+    margin : 250px;
+    margin-top: 100px;
+    padding-top: 10px;
+    padding: 20px;
+    padding-left: 30px;
+    width: 20%;
+    height: auto;
+    scale: 1.4;
+}
+#fondo_exposiciones #marco_exposicion h2{
+    font-weight: bold;
+    font-size: 36px;
+    text-align: left;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border-top: 0;
+    border-bottom: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+#fondo_exposiciones #marco_exposicion #color_titulo{
+    color:orange;
+}
+#fondo_exposiciones .marco_texto_exposicion {
+    padding-left: 50px;
+    width: auto;
+    margin: 0;
+    border: 0;
+    background-color: white;
+
+    display: grid; /* Para organizar las secciones como yo quiero*/
+    grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas iguales */
+    gap: 20px; /* Espacio entre las columnas y filas */ 
+}
+#fondo_exposiciones .marco_texto_exposicion #titulo_exposicion{
+    font-style: italic;
+    color: black;
+    padding: 10px;
+}
+#fondo_exposiciones .marco_texto_exposicion #titulo_exposicion h3{
+    font-size: 28px;
+}
+#fondo_exposiciones .marco_texto_exposicion #titulo_exposicion p{
+    padding-top: 10px;
+}
+#fondo_exposiciones .marco_texto_exposicion #columna_info_exposicion{
+    padding: 20px;
+    text-align: left;
+    margin: 20%;
+    color: black;
+    scale: 1.2;
+}
+#fondo_exposiciones .marco_texto_exposicion #columna_info_exposicion .articulo_info_exposicion{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+#fondo_exposiciones .marco_texto_exposicion #columna_info_exposicion img{
+    scale: 0.5;
+}
+
+/*----------------------------------*/
+/* Obras de la coleccion individuales*/
+
+.titulo_obras{
+    padding: 20px;
+    margin: 0;
+    border: 0;
+    background-color: green;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
+.estructura_obras{
+    display: grid; /* Para organizar las secciones como yo quiero*/
+    grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas iguales */
+}
+
+.texto_obras{
+    margin-top: 150px;
+    margin-right: 100px;
+}
+
+.fondo_imagenes_obras img{
+    margin: 100px;
+    width: 350px;
+    height: 425px;
+
+    border: 2px solid black; /* Borde sólido de 2px de color negro */
+    padding: 10px; /* Relleno interno de 10px alrededor de la imagen */
+    display: inline-block; /* Permite que el marco se ajuste al tamaño de la imagen */
+}
+
+/*--------------------------------*/
+/* Informacion del museo (apertura, horario ,etc) */
+#horario {
+    padding: 20px;
+    text-align: center;
+}
+
+#horario h2 {
+    color: #333;
+}
+
+#horario table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#horario table, #horario th, #horario td {
+    border: 1px solid gray;
+}
+
+#horario th, #horario td {
+    padding: 8px;
+    text-align: center;
+}
+#calendario{
+    margin: 20px;
+    text-align: center;
+}
+.tabla_calenadrio{
+    width: 60%;
+    margin: 0 auto; /* Establece márgenes automáticos para centrar horizontalmente */
+    padding: 20px;
+    text-align: center;
+}
+.tabla_calenadrio td{
+    padding: 20px;
+}
+.tabla_calenadrio .abierto{
+    background-size: 5px;
+    
+    background-color: lightgreen;
+}
+.tabla_calenadrio .cerrado{
+    background-color: lightcoral;
+}
+.tabla_calenadrio .mitad_abierto{
+    background-color: lightyellow;
+}
+#info_entradas{
+    text-align: center;
+
+}
+
+/*--------------------------------*/
+/* Configuracion Experiencias.html */
+.section_experiencias{
+    display: flex;
+    justify-content: center;
+    align-items:flex-start;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.experiencias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Crea 2 columnas iguales */
+    gap: 50px; /* Espacio entre las columnas y filas */
+    padding: 0 50px; /* Espacio lateral */
+    width: 100%;
+    max-width: 1200px; /* Limita el ancho máximo del contenedor */
+    margin: 0 auto;
+    justify-content: center;
+}
+.experiencias article{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px black;
+    transition: box-shadow 0.5s, transform 0.5s;
+}
+.experiencias h2{
+    font-style: italic;
+    color: black;
+}
+.main_experiencias{
+    text-align: center;
+}
+
+.formulario_experiencias {
+    margin: 50px auto; /* Centrar horizontalmente */
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px; /* Limitar el ancho máximo */
+}
+
+.formulario_experiencias label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    width: 500px;
+}
+
+.formulario_experiencias input, .formulario_experiencias textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+.formulario_experiencias textarea{
+    height: 300px;
+}
+.formulario_experiencias button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario_experiencias button:hover {
+    background-color: #0056b3;
+}
+
+.nombre_usuario{
+    color: black;
+    font-weight: bold;
+}
+.textoUsuario{
+    padding-left: 30px;
+    font-style: oblique;
+    font-size: 14px;
+}
+.experiencias img{
+    scale: 0.7;
+    margin: 0px;
+    padding: 10px; 
+}
+
+/*--------------------------------*/
+/* Formulario Index de inicio sesion*/
+
+.login-section {
+    margin-top: 10px;
+    padding: 10px;
+    width: 300px;
+    padding-left: 30px;
+    background-color: #333;
+}
+.login-section form {
+    display: flex;
+    flex-direction: column;
+}
+.login-section label, .login-section input, .login-section button {
+    margin-bottom: 10px;
+}
+/* Cuando hay error en el inicio de sesion */
+.error-message {
+    color: #f44336; /* Rojo para el texto de error */
+    background-color: #ffe6e6; /* Fondo rojo claro */
+    border: 1px solid #f44336; /* Borde rojo */
+    padding: 10px; /* Relleno */
+    border-radius: 5px; /* Bordes redondeados */
+    margin-bottom: 20px; /* Espacio inferior */
+}
+
+.error-link {
+    color: #d32f2f; /* Color rojo para el enlace */
+    text-decoration: none; /* Sin subrayado */
+    font-weight: bold; /* Negrita */
+}
+
+.error-link:hover {
+    text-decoration: underline; /* Subrayado al pasar el ratón */
+}
+/*--------------------------------*/
+/* Crear Obras */
+
+.crear_obra {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    width: 600px;
+    padding: 20px;
+}
+
+.crear_obra form {
+    display: flex;
+    flex-direction: column;
+}
+#descripcion{
+    width: 580px;
+    height: 100px;
+}
+
+/*--------------------------------*/
+/* Imagen Dinamica de las imagenes de la BD mediante URL */
+/*
+.imagen_preview {
+    display: none;
+    position: absolute;
+    border: 1px solid #ccc;
+    max-width: 400px;
+}*/
+.preview {
+    display: none;
+    position: absolute;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.preview img {
+    max-width: 200px;
+    max-height: 200px;
+}
+.formulario_seccion_imagen{
+    margin-bottom: 150px;
+}
+
+.formulario_seccion_imagen label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.formulario_seccion_imagen button:hover {
+    background-color: #012a57;
+}
+/*--------------------------------*/
+/* Main de crear Obras */
+
+
+
+.formulario_seccion label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+/*--------------------------------*/
+/* Detalles de las obras de mostrar_obras.php */
+
+.detalle_obra {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.detalle_obra h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.detalle_obra img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 20px;
+}
+
+.detalle_obra p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.detalle_obra p strong {
+    font-weight: bold;
+}
+
+/*--------------------------------*/
+/* Cambio de icono en inicio sesion */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover, .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.icono-options {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.icono-options label {
+    cursor: pointer;
+}
+
+.icono-imagen {
+    width: 100px;
+    height: 100px;
+    border: 2px solid transparent;
+}
+
+.icono-options input[type="radio"]:checked + .icono-imagen {
+    border-color: #333;
+}
+/*--------------------------------*/
+/* Paginacion para las colecciones */
+.paginacion {
+    display: flex;
+    justify-content: center; /* Centrar los enlaces de paginación */
+    align-items: center; /* Centrar verticalmente */
+    padding: 10px; /* Espaciado alrededor de la paginación */
+    margin: 20px 0; /* Margen superior e inferior */
+}
+
+.paginacion a {
+    color: #333; /* Color del texto */
+    text-decoration: none; /* Quitar subrayado */
+    padding: 8px 12px; /* Espaciado interno */
+    margin: 0 5px; /* Espaciado entre los enlaces */
+    border: 1px solid #ddd; /* Borde alrededor de los enlaces */
+    border-radius: 4px; /* Bordes redondeados */
+    transition: background-color 0.3s, color 0.3s; /* Transición suave para los cambios de color */
+}
+
+.paginacion a:hover {
+    background-color: #333; /* Fondo azul al pasar el ratón */
+    color: #fff; /* Color del texto blanco al pasar el ratón */
+}
+
+section article .widget_obras {
+    display: none;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #333;
+    color: white;
+    padding: 5px;
+    border-radius: 3px;
+    max-width: 150px;
+    font-size: 12px;
+    box-shadow: 0 4px 8px black;
+}
+/*--------------------------------*/
+/* Estilo para la sección de registro exitoso */
+.registro-exitoso {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.registro-exitoso .mensaje {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.registro-exitoso .mensaje h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.registro-exitoso .mensaje p {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.registro-exitoso .boton-iniciar-sesion {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.registro-exitoso .boton-iniciar-sesion:hover {
+    background-color: #45a049;
+}
